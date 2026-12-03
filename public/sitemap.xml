@@ -22,27 +22,27 @@
     </image:image>
 
     <image:image>
-      <image:loc>https://www.vibhudixit.in/client-work/cleanmax-prism.png</image:loc>
-      <image:title>CleanMax PRISM by Vibhu Dixit</image:title>
-      <image:caption>Client portal work by Vibhu Dixit — CleanMax PRISM</image:caption>
-    </image:image>
-
-    <image:image>
       <image:loc>https://www.vibhudixit.in/client-work/zentrevo.png</image:loc>
       <image:title>Zentrevo by Vibhu Dixit</image:title>
       <image:caption>Client portal work by Vibhu Dixit — Zentrevo</image:caption>
     </image:image>
 
     <image:image>
-      <image:loc>https://www.vibhudixit.in/client-work/intune-attendance.png</image:loc>
-      <image:title>Intune Attendance AI by Vibhu Dixit</image:title>
-      <image:caption>Client portal work by Vibhu Dixit — Intune Attendance AI</image:caption>
+      <image:loc>https://www.vibhudixit.in/client-work/cspa-portal.png</image:loc>
+      <image:title>CSPA Azure Assessment Portal by Vibhu Dixit</image:title>
+      <image:caption>Azure Cloud Security Assessment Portal by Vibhu Dixit</image:caption>
     </image:image>
 
     <image:image>
-      <image:loc>https://www.vibhudixit.in/client-work/cleanmax-corporate.png</image:loc>
-      <image:title>CleanMax Corporate by Vibhu Dixit</image:title>
-      <image:caption>Client portal work by Vibhu Dixit — CleanMax Corporate</image:caption>
+      <image:loc>https://www.vibhudixit.in/client-work/securityastra.png</image:loc>
+      <image:title>AzureThreatMap by Vibhu Dixit</image:title>
+      <image:caption>SecurityAstra AzureThreatMap attack-path visualization by Vibhu Dixit</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://www.vibhudixit.in/client-work/m365-advisor.png</image:loc>
+      <image:title>M365 Advisor by Vibhu Dixit</image:title>
+      <image:caption>Unified Microsoft 365 Compliance Advisor by Vibhu Dixit</image:caption>
     </image:image>
   </url>
 </urlset>

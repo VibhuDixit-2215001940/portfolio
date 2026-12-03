@@ -24,64 +24,64 @@ const clientDeliveries = [
     tags: ['Responsive Web', 'Editorial UI', 'Search & Filtering', 'AI & WhatsApp'],
   },
   {
-    id: 'cleanmax-prism',
-    client: 'CleanMax Assets',
-    category: 'Enterprise DPR & Site Monitoring',
-    title: 'CleanMax PRISM — Project Reporting & Site Monitoring',
-    url: 'http://20.235.119.84/dpr/login',
-    displayUrl: '20.235.119.84/dpr/login',
-    screenshot: '/client-work/cleanmax-prism.png',
-    screenshotAlt: 'CleanMax PRISM Project Reporting, Insight and Site Monitoring portal login',
+    id: 'cspa-portal',
+    client: 'Vibhu Dixit · Cloud Security',
+    category: 'Azure Cloud Security Automation',
+    title: 'CSPA — Azure Cloud Security Assessment Portal',
+    url: 'https://cspa.vibhudixit.in/',
+    displayUrl: 'cspa.vibhudixit.in',
+    screenshot: '/client-work/cspa-portal.png',
+    screenshotAlt: 'Azure Cloud Security Assessment Portal with checklist selection and PowerShell one-liners',
     overview:
-      'Internal enterprise Daily Progress Report (DPR) and site-monitoring workspace for CleanMax Assets teams managing Offsite & Carbon renewable energy deployments.',
+      'Cloud Security Automation portal that turns Azure assessments into one-line PowerShell commands — select a checklist, paste into Azure Cloud Shell, and download a professional HTML security report.',
     solution:
-      'Delivered a secure role-based enterprise portal supporting 10 distinct operational roles, corporate credential authentication, session persistence, and streamlined site-level DPR reporting workflows.',
+      'Built an interactive assessment workspace with category-based checklists (IAM, Storage, Network, Compute, Defender, Full Compliance), one-liner command generation, AI assistant chat, and automated HTML report delivery.',
     highlights: [
-      '10-role RBAC architecture (Super Admin & site operations)',
-      'Corporate workspace authentication with persistent session controls',
-      'Centralized Project Reporting, Insight & Site Monitoring (PRISM)',
+      'Six assessment checklists spanning IAM, Storage, Network, Compute & Defender',
+      'One-command PowerShell pull from GitHub → Cloud Shell → HTML report',
+      'Built-in Azure AI assistant for assessment guidance',
     ],
-    tags: ['Enterprise Portal', 'RBAC (10 Roles)', 'DPR Workflows', 'Site Monitoring'],
+    tags: ['Azure Security', 'PowerShell Automation', 'Cloud Shell', 'HTML Reports'],
   },
   {
-    id: 'intune-attendance',
-    client: 'CleanMax',
-    category: 'Workforce AI & Microsoft SSO',
-    title: 'CleanMax Attendance AI — Intune Workforce Portal',
-    url: 'https://intune-attendence.vercel.app/',
-    displayUrl: 'intune-attendence.vercel.app',
-    screenshot: '/client-work/intune-attendance.png',
-    screenshotAlt: 'CleanMax Intune Attendance AI Portal with Microsoft SSO',
+    id: 'securityastra',
+    client: 'SecurityAstra',
+    category: 'Cloud Security Simulator',
+    title: 'AzureThreatMap — Attack Path Visualization',
+    url: 'https://www.securityastra.me/',
+    displayUrl: 'www.securityastra.me',
+    screenshot: '/client-work/securityastra.png',
+    screenshotAlt: 'AzureThreatMap landing page with interactive cloud threat graph visualization',
     overview:
-      'Enterprise workforce attendance AI portal built for CleanMax teams with Intune/corporate identity integration and multi-tier role access.',
+      'Real-time Azure attack-path visualization platform that lets security teams explore cloud infrastructure blast radius and map threat paths before attackers do.',
     solution:
-      'Engineered a clean authentication gateway and attendance portal supporting Microsoft SSO ("Sign in with Microsoft"), credential login, multi-role RBAC switching, and edge deployment on Vercel.',
+      'Delivered an immersive cloud security simulator with interactive node-graph threat maps, authenticated platform access, and real-time blast-radius exploration across Azure infrastructure.',
     highlights: [
-      'Microsoft SSO enterprise identity integration alongside credential auth',
-      'Multi-role access hierarchy with Super Admin & operational views',
-      'Production-hosted on Vercel with responsive UI',
+      'Interactive Azure threat-map graph with live attack-path highlights',
+      'Blast-radius exploration across cloud infrastructure topology',
+      'Secure platform auth with sign-in / sign-up access gate',
     ],
-    tags: ['Attendance AI', 'Microsoft SSO', 'RBAC', 'Vercel'],
+    tags: ['Threat Mapping', 'Azure Security', 'Graph Visualization', 'Simulator'],
   },
   {
-    id: 'cleanmax-corporate',
-    client: 'CleanMax Enviro Energy Solutions',
-    category: 'Corporate Flagship · Renewable Energy',
-    title: 'CleanMax — Net-Zero & C&I Renewable Energy Platform',
-    url: 'https://www.cleanmax.com/',
-    displayUrl: 'www.cleanmax.com',
-    screenshot: '/client-work/cleanmax-corporate.png',
-    screenshotAlt: 'CleanMax corporate website hero banner — Powering Sustainability',
+    id: 'm365-advisor',
+    client: 'M365 Advisor',
+    category: 'Microsoft 365 Compliance Advisor',
+    title: 'M365 Advisor — Unified Compliance Platform',
+    url: 'https://m365advisor.vibhudixit.in/',
+    displayUrl: 'm365advisor.vibhudixit.in',
+    screenshot: '/client-work/m365-advisor.png',
+    screenshotAlt: 'M365 Advisor unified Microsoft 365 compliance advisor hero and framework hub',
     overview:
-      'Corporate digital flagship for Asia’s #1 commercial & industrial (C&I) renewable energy provider managing a 4.2 GW operational portfolio across 593+ corporate clients.',
+      'Unified Microsoft 365 compliance advisor that integrates security baselines, identity audit tools, and compliance frameworks to keep tenants secure against leading cloud standards.',
     solution:
-      'Delivered a high-impact enterprise web experience showcasing Offsite Solar/Wind/Hybrid Farms, Onsite Solar, Carbon Solutions, global case studies (Google, Equinix, BIAL, Cisco), and lead-capture funnels.',
+      'Shipped a framework-driven audit platform covering CIS L1/L2, ISO 27001/27002, DPDP Act 2023, plus premium HIPAA and RBI NBFC baselines — with installable commands, docs, and guided test runs.',
     highlights: [
-      'Showcases 4.2 GW portfolio & 593+ enterprise clients across 10+ states',
-      'Dedicated solution hubs for Offsite, Onsite Solar, and Carbon solutions',
-      'Enterprise partnership showcase, careers portal & contact workflows',
+      '44+ automated CIS Microsoft 365 Foundations Benchmark controls',
+      'ISO 27001/27002, DPDP Act 2023, HIPAA & RBI NBFC framework coverage',
+      'Installable audit commands with docs, tests, and AI chat assistant',
     ],
-    tags: ['Corporate Flagship', 'Enterprise UX', 'Interactive Motion', 'Sustainability'],
+    tags: ['M365 Compliance', 'CIS Benchmarks', 'ISO 27001', 'DPDP Act'],
   },
 ]
 
@@ -108,8 +108,8 @@ export default function ClientWork() {
           <em>Shipped &amp; Live</em>
         </h2>
         <p className="section-sub">
-          Real-world web applications and enterprise portals delivered to clients — from
-          travel concierge platforms to renewable energy corporate flagships and RBAC enterprise tools.
+          Real-world web applications and security platforms shipped live — from
+          travel concierge portals to Azure threat mapping and Microsoft 365 compliance tooling.
         </p>
       </div>
 

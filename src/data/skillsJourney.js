@@ -154,7 +154,7 @@ export const skillTools = [
     journey: [
       'Certified Microsoft Azure Security Engineer (AZ-500), Azure Administrator (AZ-104), Identity Admin (SC-300), AZ-900 & SC-900.',
       'Managed cloud identities, RBAC policies, and secure infrastructure deployments during work at Meridian Solutions.',
-      'Delivered Microsoft SSO-authenticated portals such as CleanMax Intune Attendance AI.',
+      'Built Microsoft 365 compliance tooling such as M365 Advisor with CIS, ISO, and DPDP frameworks.',
     ],
   },
   {
@@ -190,7 +190,7 @@ export const skillTools = [
     journey: [
       'Implemented automated security testing workflows targeting OWASP Top 10 web vulnerabilities (SQLi, XSS, auth flaws).',
       'Earned EC-Council SQL Injection Attacks certification and Certified API Breaching Expert credential.',
-      'Applied secure coding, input sanitization, and role-based access controls across client portals like CleanMax PRISM.',
+      'Applied secure coding and access controls across platforms like CSPA, AzureThreatMap, and M365 Advisor.',
     ],
   },
   {
@@ -250,7 +250,7 @@ export const skillTools = [
     accent: '#38bdf8',
     scatter: { left: 12, top: 80, rotate: 6, delay: 0.2 },
     journey: [
-      'Built responsive frontends for live client portals including CleanMax PRISM DPR, Attendance AI, and Zentrevo.',
+      'Built responsive frontends for live portals including CSPA, AzureThreatMap, M365 Advisor, and Zentrevo.',
       'Developed the Swipe2Clean user portal with real-time tracking, leaderboards, and gamification (+65% engagement).',
       'Engineered this interactive portfolio with React 19, Three.js 3D QR rendering, and Motion choreography.',
     ],
@@ -298,7 +298,7 @@ export const skillTools = [
     accent: '#fb7185',
     scatter: { left: 84, top: 82, rotate: 5, delay: 0.4 },
     journey: [
-      'Crafted accessible semantic layouts and custom glassmorphic/editorial themes across Zentrevo and CleanMax portals.',
+      'Crafted accessible semantic layouts and custom themes across Zentrevo, CSPA, and SecurityAstra platforms.',
       'Built smooth CSS keyframe marquees, masked video sections, and dark-ember responsive design systems.',
       'Ensured zero horizontal overflow and crisp typography across mobile, laptop, and desktop breakpoints.',
     ],
@@ -323,7 +323,7 @@ export const skillTools = [
     scatter: { left: 61, top: 24, rotate: 6, delay: 0.6 },
     journey: [
       'Delivered mobile-first, multi-viewport interfaces tested across 375px mobile, 1366×768 laptop, and 1440px+ desktop.',
-      'Designed role-based login portals (CleanMax PRISM, Intune Attendance AI) with clean touch and keyboard usability.',
+      'Designed authenticated security portals (AzureThreatMap, CSPA, M365 Advisor) with clean touch and keyboard usability.',
       'Optimized above-the-fold visual hierarchy so recruiters and clients can act immediately.',
     ],
   },
