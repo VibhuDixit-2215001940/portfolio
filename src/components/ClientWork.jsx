@@ -83,6 +83,26 @@ const clientDeliveries = [
     ],
     tags: ['M365 Compliance', 'CIS Benchmarks', 'ISO 27001', 'DPDP Act'],
   },
+  {
+    id: 'swipe2clean',
+    client: 'Swipe2Clean',
+    category: 'Civic Tech · Waste Management',
+    title: 'Swipe2Clean — Domestic Waste & Cleanathon Platform',
+    url: 'https://swipe2clean.vibhudixit.in/',
+    displayUrl: 'swipe2clean.vibhudixit.in',
+    screenshot: '/client-work/swipe2clean.png',
+    screenshotAlt: 'Swipe2Clean Hindi cleanliness mission landing page with Login/SignUp CTA',
+    overview:
+      'Civic-tech platform that revolutionizes domestic waste management — helping citizens schedule, track, and optimize waste collection while driving community Cleanathons aligned with the Swachh Bharat mission.',
+    solution:
+      'Built a bilingual Hindi/English web app with event discovery & participation, citizen Login/SignUp, Admin and Business portals, 3R awareness flows, feedback capture, and partner links to Swachh Bharat / Nagar Nigam initiatives.',
+    highlights: [
+      'Community Cleanathon event listings with participate workflows',
+      'Citizen auth plus Admin & Business portal entry points',
+      'Hindi-first Swachhata mission UI with 3R awareness & feedback',
+    ],
+    tags: ['Civic Tech', 'Waste Management', 'Events', 'Bilingual UI'],
+  },
 ]
 
 export default function ClientWork() {
