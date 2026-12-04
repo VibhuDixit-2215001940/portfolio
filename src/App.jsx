@@ -5,6 +5,7 @@ import Experience from './components/Experience.jsx'
 import Skills from './components/Skills.jsx'
 import Projects from './components/Projects.jsx'
 import ClientWork from './components/ClientWork.jsx'
+import AgentFabric from './components/AgentFabric.jsx'
 import Credentials from './components/Credentials.jsx'
 import WorkLocation from './components/WorkLocation.jsx'
 import Contact from './components/Contact.jsx'
@@ -23,6 +24,7 @@ export default function App() {
         <Skills />
         <Projects />
         <ClientWork />
+        <AgentFabric />
         <Credentials />
         <WorkLocation />
         <Contact />
