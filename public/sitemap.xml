@@ -50,5 +50,11 @@
       <image:title>Swipe2Clean by Vibhu Dixit</image:title>
       <image:caption>Swipe2Clean domestic waste management and Cleanathon platform by Vibhu Dixit</image:caption>
     </image:image>
+
+    <image:image>
+      <image:loc>https://www.vibhudixit.in/client-work/pentestai.png</image:loc>
+      <image:title>PentestAI by Vibhu Dixit</image:title>
+      <image:caption>PentestAI automated VAPT scan console by Vibhu Dixit</image:caption>
+    </image:image>
   </url>
 </urlset>

@@ -103,6 +103,26 @@ const clientDeliveries = [
     ],
     tags: ['Civic Tech', 'Waste Management', 'Events', 'Bilingual UI'],
   },
+  {
+    id: 'pentestai',
+    client: 'PentestAI',
+    category: 'Automated VAPT · Scan Console',
+    title: 'PentestAI — Smarter Security Starts Here',
+    url: 'https://pentest.vibhudixit.in/',
+    displayUrl: 'pentest.vibhudixit.in',
+    screenshot: '/client-work/pentestai.png',
+    screenshotAlt: 'PentestAI scan console overview with Launch scan CTA and live volume stats',
+    overview:
+      'AI-assisted penetration testing console for network, web, and endpoint coverage — launch scans, track volume live, and keep an archive of assessments from one dark-ops workspace.',
+    solution:
+      'Shipped a full scan console with Overview / Scans / Launch / Archive flows, authenticated operator sessions, severity tracking, and live account volume metrics across All, Network, Web, and Endpoint scans.',
+    highlights: [
+      'Unified scan console for Network, Web & Endpoint assessments',
+      'One-click Launch scan with browseable archive & severity hits',
+      'Live volume dashboard with operator auth, alerts & settings',
+    ],
+    tags: ['VAPT Automation', 'Scan Console', 'Web Security', 'AI-Assisted'],
+  },
 ]
 
 export default function ClientWork() {
